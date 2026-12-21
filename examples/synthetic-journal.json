@@ -1,0 +1,32 @@
+{
+  "synthetic": true,
+  "notice": "Invented example data. No real account, handle, or following list is shown.",
+  "run_id": "synthetic-run-0001",
+  "started_at": "2026-01-15T09:30:00Z",
+  "mode": "approved_write",
+  "rule": "inactive-180-days-no-interaction",
+  "cap": 15,
+  "matched": 38,
+  "protected_exclusions": 5,
+  "held_back_proposal_only": 4,
+  "writes": [
+    {
+      "account_id": "synthetic-account-0001",
+      "handle": "@example-inactive-one",
+      "action": "unfollow",
+      "restore": "refollow synthetic-account-0001 in a capped restore run",
+      "restore_caveat": "private accounts may need to re-approve the follow"
+    },
+    {
+      "account_id": "synthetic-account-0002",
+      "handle": "@example-inactive-two",
+      "action": "unfollow",
+      "restore": "refollow synthetic-account-0002 in a capped restore run",
+      "restore_caveat": "private accounts may need to re-approve the follow"
+    }
+  ],
+  "writes_made": 2,
+  "note_on_counts": "This example lists 2 writes for brevity. A real journal lists every write.",
+  "waiting_on_owner": "approve or decline the remaining proposed IDs",
+  "blocker": null
+}
